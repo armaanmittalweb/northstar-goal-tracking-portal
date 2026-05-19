@@ -1,0 +1,8 @@
+{
+  "demoCredentials": [
+    { "role": "Employee", "name": "Aisha Verma", "email": "employee@demo.local", "password": "demo123" },
+    { "role": "Manager", "name": "Rohan Mehta", "email": "manager@demo.local", "password": "demo123" },
+    { "role": "Admin", "name": "Priya Nair", "email": "admin@demo.local", "password": "demo123" }
+  ],
+  "note": "The live demo uses an in-app role switcher and browser localStorage. This JSON file documents demo credentials for submission packaging."
+}

@@ -1,0 +1,19 @@
+{
+  "name": "northstar-goal-tracking-portal",
+  "version": "1.0.0",
+  "description": "Browser based Goal Setting and Tracking Portal demo for Employee, Manager, and Admin journeys.",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "serve": "python3 -m http.server 8080"
+  },
+  "keywords": [
+    "goals",
+    "performance",
+    "check-ins",
+    "hr-tech",
+    "localstorage-demo"
+  ],
+  "author": "OpenAI generated demo",
+  "license": "MIT"
+}
